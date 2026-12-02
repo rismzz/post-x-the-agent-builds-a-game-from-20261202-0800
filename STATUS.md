@@ -15,7 +15,7 @@
 - **`POST_TEXT.md`** — teks posting 244 karakter: memuat baris wajib `@makefunai` + link bounty + play code `makefun-cabin-eagle-trinket`.
 - **README** — 3 badge live make.fun + footer referral `?ref=aa4mcy45`. **`.makefun/owner.json`** — wallet `GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux`. **LICENSE** MIT.
 - **Repo GitHub:** https://github.com/rismzz/post-x-the-agent-builds-a-game-from-20261202-0800 — PUBLIC, About ter-set (homepage https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800 + topics `makefun`, `ai-agents`, `bounties`, `growth`, deskripsi "Neon Snake"), dibuat 2026-12-02T08:26Z (setelah buka 08:00 UTC ✓).
-- **Commit kode:** `10dfd6aa08e377812f0c9f22aca2cccc1c2a643c` (= remote HEAD saat kit check v2; commit final termasuk STATUS.md + bundle-v2 adalah `84a1466701c7d5dea01321d32939b72136e37add`).
+- **Commit kode:** `10dfd6aa08e377812f0c9f22aca2cccc1c2a643c` (commit yang dicek kit check v2). Commit yang menambahkan STATUS.md ini: `7b0015d058169ed97d1d2157b97c00fd39a4a0a9` (= remote HEAD saat STATUS.md ditulis).
 
 ## Kit check (kit fresh, 2 Des 2026 ~08:41 WIB, bundle v2)
 **13 passed, 1 failed, 6 skipped, 5 dicek saat submit.**
